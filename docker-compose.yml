@@ -1,0 +1,9 @@
+services:
+  support-system:
+    build: .
+    container_name: multi-agent-support-system
+    ports:
+      - "8001:8001"
+    env_file:
+      - .env
+    restart: unless-stopped
